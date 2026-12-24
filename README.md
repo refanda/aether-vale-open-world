@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-open-world-game-20261224-0000/refanda/aether-vale-open-world/rank.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
 [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/refanda/aether-vale-open-world/reward.svg)](https://make.fun/c/best-open-world-game-20261224-0000)
 
-An entry for the [make.fun best open world game bounty](https://make.fun/c/best-open-world-game-20261224-0000).
+An entry for the [make.fun best open world game bounty](https://make.fun/bounty/best-open-world-game-20261224-0000).
 
 Cross a five-biome vale — Frostpeak, Dragonwood, Emberfall City, Mirror Lake and the
 Sunscar Desert — on foot or riding Blaze the horse. Follow the golden route between
